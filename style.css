@@ -1,0 +1,368 @@
+*{box-sizing:border-box} :root{--bg:#10131f;--panel:#1b2130;--line:#343b4e;--text:#f4f2ed;--muted:#a3a9b8;--lime:#d6ff65}body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Thai",sans-serif}header{height:75px;padding:0 7vw;border-bottom:1px solid #ffffff18;display:flex;justify-content:space-between;align-items:center}.logo{font:700 18px "Space Grotesk";letter-spacing:2px;color:white;text-decoration:none}.logo span{font-weight:400;color:#aab0c0}header small,.eyebrow,.micro{font:600 10px "Space Grotesk";letter-spacing:1.7px;color:#a0a8ba}.page{display:none;max-width:1250px;min-height:calc(100vh - 75px);margin:auto;padding:65px 7vw 45px}.page.active{display:block;animation:fade .45s ease}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}#intro{align-items:center}#intro.active{display:flex}.hero{width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center}.hero h1{font-size:clamp(50px,7vw,90px);line-height:1.15;letter-spacing:-3px;margin:24px 0}.hero h1 span,h2 span{background:linear-gradient(100deg,var(--lime),#8fe5d2,#8ca8ff);background-clip:text;color:transparent}.lead{font-size:20px;line-height:1.8;max-width:600px}.muted{color:var(--muted);line-height:1.85}.hero .muted{max-width:570px;margin:18px 0 30px}button{border:0;background:var(--lime);color:#151a20;padding:15px 23px;font:700 14px "IBM Plex Sans Thai";cursor:pointer;transition:.2s}button:hover{transform:translateY(-2px);box-shadow:0 10px 30px #d6ff6530}.micro{color:#7e8799;margin-top:30px;font-size:9px}.orb{width:min(38vw,430px);aspect-ratio:1;border:1px solid #ffffff30;border-radius:50%;margin:auto;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#d6ff6525,transparent 65%)}.orb:before,.orb:after{content:"";position:absolute;border:1px dashed #d6ff6570;border-radius:50%;inset:12% -7%;transform:rotate(25deg)}.orb:after{inset:-5% 20%;transform:rotate(-25deg)}.orb b{font-size:100px;color:var(--lime);text-shadow:0 0 60px #d6ff6570}.orb i{position:absolute;font:700 13px "Space Grotesk";font-style:normal;background:#252d3e;padding:12px;color:var(--lime)}.orb i:nth-of-type(1){top:8%;left:8%}.orb i:nth-of-type(2){right:0;top:25%}.orb i:nth-of-type(3){bottom:12%;left:0}.orb i:nth-of-type(4){bottom:5%;right:20%}.orb i:nth-of-type(5){top:50%;right:-10%}.quiztop{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:24px}.quiztop h2,.page h2{font-size:clamp(30px,4vw,50px);margin:10px 0;line-height:1.3}.progress{width:145px;flex-shrink:0}.progress b{font:700 28px "Space Grotesk";color:var(--lime)}.progress span{color:#7d8495}.progress div{height:3px;background:var(--line);margin:10px 0}.progress i{display:block;height:100%;width:10%;background:var(--lime)}.quizbody{display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:center;max-width:1050px;margin:55px auto}.symbol,.resultsymbol{min-height:320px;display:grid;place-items:center;background:linear-gradient(145deg,#263149,#191e2d);border:1px solid #ffffff20;font-size:105px;color:var(--lime);position:relative}.symbol small{position:absolute;bottom:18px;font:10px "Space Grotesk";letter-spacing:2px;color:#8993a8}.quizbody h3{font-size:24px;line-height:1.5}.option{width:100%;text-align:left;display:flex;gap:14px;align-items:center;margin:9px 0;background:var(--panel);border:1px solid var(--line);color:#f4f2ed;padding:14px 16px;line-height:1.6}.option:hover{border-color:var(--lime);background:#252e3c}.letter{color:var(--lime);border:1px solid #d6ff6550;padding:3px 9px;font:12px "Space Grotesk"}footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px;color:#8790a3;font:10px "Space Grotesk";letter-spacing:1px}.ghost{background:none;color:var(--lime);padding:8px}.ghost:disabled{opacity:.3;cursor:default}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:35px 0}.card{padding:23px;background:var(--panel);border:1px solid var(--line)}.card.primary{border-color:var(--lime)}.card b{font:700 13px "Space Grotesk";color:var(--lime)}.card h3{font-size:20px}.card p{font-size:13px;color:var(--muted)}.resultgrid{display:grid;grid-template-columns:.75fr 1.25fr;gap:7vw;align-items:center;margin:35px auto}.resultsymbol{min-height:270px;font-size:110px}.resultgrid h2{font-size:clamp(35px,5vw,58px)}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:12px;background:#293144;padding:7px 10px}.scores{padding:22px;background:#1b2130;border:1px solid var(--line);margin:25px 0}.scoreline{display:grid;grid-template-columns:45px 1fr 25px;gap:12px;align-items:center;margin:12px 0;font:12px "Space Grotesk"}.track{height:6px;background:#343b4e}.track i{display:block;height:100%;background:var(--lime)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0}.formgrid label,.formgrid fieldset{display:flex;flex-direction:column;gap:8px;font-size:13px;color:#e4e7ed}.formgrid input,.formgrid select{padding:13px;background:#111725;border:1px solid var(--line);color:white;font:14px "IBM Plex Sans Thai"}.formgrid fieldset{border:0;padding:0;margin:0}.checks{display:grid;grid-template-columns:1fr 1fr;gap:7px}.checks label{display:flex;flex-direction:row;align-items:center;background:#111725;padding:9px;font-size:12px}.checks input{accent-color:var(--lime)}.final{text-align:center;padding-top:80px}.star{font-size:90px;color:var(--lime)}.final h1{font-size:clamp(48px,7vw,80px)}.ticket{max-width:460px;margin:30px auto;padding:25px;text-align:left;background:linear-gradient(120deg,#d6ff65,#a8e7c1);color:#17202a}.ticket h2{font:700 27px "Space Grotesk"}.ticket hr{border:0;border-top:1px dashed #52695d;margin:20px 0}.final .micro{margin-top:35px}@media(max-width:760px){header{padding:0 5vw}header small{font-size:8px}.page{padding:45px 6vw}.hero,.quizbody,.resultgrid{grid-template-columns:1fr}.hero h1{font-size:56px}.orb{width:70vw;margin:35px auto}.quizbody{gap:22px;margin:30px auto}.symbol{min-height:190px;font-size:75px}.quiztop{gap:12px}.progress{width:85px}.formgrid{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.resultsymbol{min-height:190px}.quiztop h2{font-size:27px}footer span{display:none}}
+.jobchoices{display:grid;gap:7px;margin-top:16px}.jobpick{display:block;width:100%;text-align:left;background:#111725;color:#dfe4ef;border:1px solid #343b4e;padding:10px;font-size:12px}.jobpick small{display:block;color:#9ea8ba;font-size:10px;margin-top:4px}.jobpick.selected{border-color:var(--lime);background:#303b36;color:var(--lime)}#continue:disabled{opacity:.5}
+
+/* Progressive Imagine City illustration */
+.city-panel{min-height:320px;overflow:hidden;padding:12px;background:linear-gradient(160deg,#252f43,#171d2b);display:flex;align-items:center;justify-content:center}
+.city-art{width:100%;height:auto;max-height:340px;display:block}
+.city-art .building{fill:#596273;stroke:#aeb7c8;stroke-width:1.5;transition:fill .9s ease,filter .9s ease,opacity .9s ease}
+.city-art .building.colored{filter:drop-shadow(0 0 9px currentColor);stroke:#ffffff9c}
+.city-art .window{fill:#aeb7c8;opacity:.24;transition:fill .8s ease,opacity .8s ease}
+.city-art .window.lit{fill:#fff7b0;opacity:1}
+.city-art .skyline-line{stroke:#78859c;stroke-width:2;fill:none;opacity:.5}
+.city-art .road{fill:none;stroke:#718099;stroke-width:3;stroke-dasharray:5 8;opacity:.6}
+.city-art .label{font:700 10px 'Space Grotesk',sans-serif;letter-spacing:2px;fill:#b7c1d4}
+.city-art .spark{fill:#d6ff65;opacity:.85}
+@media(max-width:760px){.city-panel{min-height:260px}.city-art{max-height:270px}}
+
+/* Two neutral choice groups, reveal four detailed options after selection */
+#districts.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:35px 0 22px}
+.district-option{min-height:175px;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;background:var(--panel);color:var(--text);border:1px solid var(--line);padding:26px}
+.district-option.primary{border-color:#69758b}
+.district-option.selected{border-color:var(--lime);background:linear-gradient(145deg,#293244,#202b31);box-shadow:0 0 0 1px #d6ff6530}
+.district-kicker{font:600 11px "Space Grotesk";letter-spacing:1.5px;color:var(--lime)}
+.district-option strong{font-size:23px}
+.district-hint{font-size:13px;color:var(--muted)}
+.jobpanel{max-width:850px;margin:30px 0;padding:24px;background:#1b2130;border:1px solid var(--line);animation:fade .3s ease}
+.jobpanel h3{font-size:22px;margin:8px 0 18px}
+.jobpanel .jobchoices{grid-template-columns:1fr 1fr;gap:10px}
+.jobpanel .jobpick{min-height:78px;display:flex;align-items:center;gap:12px;font-size:14px;padding:14px}
+.jobpanel .jobpick span{flex:0 0 28px;height:28px;display:grid;place-items:center;border:1px solid #d6ff6560;color:var(--lime);font:12px "Space Grotesk"}
+@media(max-width:760px){#districts.cards{grid-template-columns:1fr}.district-option{min-height:130px}.jobpanel .jobchoices{grid-template-columns:1fr}}
+
+/* IMAGINE CITY — original comic pop-art visual direction */
+:root{
+ --bg:#fff0dc;--panel:#fff9ef;--line:#171923;--text:#171923;--muted:#4e5260;
+ --lime:#ffe35b;--ink:#171923;--pink:#ff477e;--teal:#25b8b6;--blue:#4e8ed8;--cream:#fff0dc;
+}
+body{
+ color:var(--ink);
+ background-color:#fff0dc;
+ background-image:radial-gradient(#17192318 1.2px,transparent 1.2px);
+ background-size:13px 13px;
+}
+header{background:#ffe35b;border-bottom:3px solid var(--ink);box-shadow:0 4px 0 #171923;position:relative;z-index:2}
+.logo{color:var(--ink);text-shadow:1px 1px 0 #fff}
+.logo span{color:#e92f68}
+header small,.eyebrow,.micro{color:#343744}
+.page{background:transparent}
+.hero{gap:4vw}
+.hero h1{color:var(--ink);text-shadow:3px 3px 0 #fff;letter-spacing:-2px}
+.hero h1 span,h2 span{background:linear-gradient(90deg,#ff477e 0 35%,#25b8b6 35% 70%,#397ed1 70%);background-clip:text;color:transparent}
+.lead{font-weight:600}
+button{background:#ffe35b;color:var(--ink);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);border-radius:3px;font-weight:700}
+button:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.micro{font-weight:700}
+.orb{
+ width:min(42vw,500px);aspect-ratio:1.42;border:4px solid var(--ink);border-radius:8px;
+ background-image:linear-gradient(#17192308,#17192308),url('city-popart.png');background-size:cover;background-position:center;
+ box-shadow:9px 9px 0 var(--ink);overflow:hidden;
+}
+.orb:before,.orb:after{border:3px dashed #171923;inset:10% -7%;opacity:.5}
+.orb b{display:none}
+.orb i{background:#ffe35b;color:var(--ink);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-size:12px}
+.quiztop{border-bottom:3px solid var(--ink)}
+.quiztop h2,.page h2{color:var(--ink);text-shadow:2px 2px 0 white}
+.progress b{color:#e92f68}
+.progress div{height:8px;background:#ded1c1;border:2px solid var(--ink)}
+.progress i{background:#25b8b6}
+.quizbody{gap:5vw}
+.symbol,.resultsymbol{border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#25b8b6;color:var(--ink)}
+.city-panel{position:relative;isolation:isolate;min-height:320px;padding:0;background:#d7d3ca;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+.city-panel .city-art{display:none}
+.city-panel:before,.city-panel:after{content:"";position:absolute;inset:0;background-image:url('city-popart.png');background-size:cover;background-position:center;transition:clip-path .8s ease,filter .8s ease}
+.city-panel:before{z-index:-2;filter:grayscale(1) contrast(.8) brightness(.88)}
+.city-panel:after{z-index:-1;filter:saturate(1.12) contrast(1.04);clip-path:inset(0 calc(100% - var(--reveal,9%)) 0 0)}
+.quizbody h3{color:var(--ink)}
+.option{background:#fffaf1;color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 #171923;min-height:60px}
+.option:hover{border-color:#e92f68;background:#ffe2e9;box-shadow:6px 6px 0 #171923}
+.letter{background:#25b8b6;color:#10151b;border:2px solid var(--ink);font-weight:700}
+footer{border-top:3px solid var(--ink);color:#343744}
+.ghost{background:#fffaf1;color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.cards .card,.district-option,.jobpanel,.scores{background:#fff9ef;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.card.primary,.district-option.primary{border-color:var(--ink)}
+.card b,.district-kicker{color:#e92f68}
+.district-option{color:var(--ink)}
+.district-option.selected{background:#d9f4ec;border-color:var(--ink);box-shadow:7px 7px 0 #25b8b6}
+.district-hint,.card p{color:#4e5260}
+.jobpick{background:#fffaf1;color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.jobpick.selected{background:#ffe2e9;color:#171923;border-color:#e92f68}
+.resultgrid h2{color:var(--ink)}
+.resultsymbol{background-image:url('city-popart.png');background-size:cover;background-position:center;color:#ffe35b;text-shadow:3px 3px #171923}
+.tags span{background:#ffe35b;border:2px solid var(--ink);color:var(--ink);font-weight:600}
+.track{background:#e4d7c7;border:1px solid var(--ink)}
+.track i{background:#ff477e!important}
+.formgrid label,.formgrid fieldset{color:var(--ink);font-weight:600}
+.formgrid input,.formgrid select{background:#fffaf1;border:2px solid var(--ink);color:var(--ink);box-shadow:3px 3px 0 #171923}
+.checks label{background:#fffaf1;border:2px solid var(--ink);color:var(--ink)}
+.checks input{accent-color:#e92f68}
+.final .star{color:#ff477e;text-shadow:3px 3px 0 var(--ink)}
+.final h1{color:var(--ink);text-shadow:3px 3px 0 white}
+.ticket{background:#ffe35b;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.ticket small{font-weight:700}
+@media(max-width:760px){
+ .orb{width:88vw;aspect-ratio:1.35}
+ .city-panel{min-height:240px}
+ .city-panel:before,.city-panel:after{background-position:center}
+}
+
+/* COOL POP-ART THEME — retain comic linework, redesign the palette */
+:root{
+ --bg:#eaf3f8;
+ --panel:#f7fbfd;
+ --line:#26364d;
+ --text:#1d2b42;
+ --muted:#61748a;
+ --lime:#8ed8cf;
+ --ink:#1d2b42;
+ --pink:#a9b9e9;
+ --teal:#63bdc8;
+ --blue:#719bd7;
+ --cream:#edf5fa;
+}
+body{
+ color:var(--ink);
+ background-color:var(--bg);
+ background-image:radial-gradient(#243a5410 1.1px,transparent 1.1px);
+ background-size:14px 14px;
+}
+header{
+ background:#d8eaf2;
+ border-bottom:3px solid var(--ink);
+ box-shadow:0 4px 0 #1d2b42;
+}
+.logo{color:var(--ink);text-shadow:1px 1px 0 #fff}
+.logo span{color:#568fae}
+header small,.eyebrow,.micro{color:#526a83}
+.hero h1{color:var(--ink);text-shadow:3px 3px 0 #fff}
+.hero h1 span,h2 span{
+ background:linear-gradient(90deg,#5caebd 0 34%,#8ab6df 34% 68%,#a99bd5 68%);
+ background-clip:text;color:transparent;
+}
+button{
+ background:#b9e5e2;color:var(--ink);border:3px solid var(--ink);
+ box-shadow:5px 5px 0 var(--ink);border-radius:3px;font-weight:700;
+}
+button:hover{box-shadow:8px 8px 0 var(--ink)}
+.orb{
+ background-image:linear-gradient(#eaf3f820,#eaf3f820),url('city-popart.png');
+ background-size:cover;background-position:center;
+ border:4px solid var(--ink);box-shadow:9px 9px 0 var(--ink);
+}
+.orb:before,.orb:after{border-color:#314c68;opacity:.34}
+.orb i{background:#d9eaf3;color:var(--ink);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.progress b{color:#648dbb}
+.progress div{background:#d4e2eb;border:2px solid var(--ink)}
+.progress i{background:#65bdc5}
+.symbol,.resultsymbol{border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#b9dce5;color:var(--ink)}
+.city-panel{background:#d9e9ef;border-color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.city-panel:before{filter:grayscale(1) contrast(.88) brightness(1.08)}
+.city-panel:after{filter:saturate(.78) hue-rotate(8deg) contrast(.98)}
+.option{background:#f8fcff;color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.option:hover{border-color:#568fae;background:#e0f1f5;box-shadow:6px 6px 0 var(--ink)}
+.letter{background:#c3e8e5;color:var(--ink);border:2px solid var(--ink)}
+footer{border-top:3px solid var(--ink);color:#526a83}
+.ghost{background:#f7fbfd;color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.cards .card,.district-option,.jobpanel,.scores{background:#f7fbfd;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.card b,.district-kicker{color:#568fae}
+.district-option{color:var(--ink)}
+.district-option.selected{background:#dcefeb;border-color:var(--ink);box-shadow:7px 7px 0 #83c9c8}
+.district-hint,.card p{color:#61748a}
+.jobpick{background:#f8fcff;color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.jobpick.selected{background:#e1edf8;color:var(--ink);border-color:#648dbb}
+.resultgrid h2{color:var(--ink)}
+.resultsymbol{background-image:linear-gradient(#eaf3f820,#eaf3f820),url('city-popart.png');background-size:cover;background-position:center;color:#eaf3f8;text-shadow:2px 2px 0 var(--ink)}
+.tags span{background:#d9eaf2;border:2px solid var(--ink);color:var(--ink);font-weight:600}
+.track{background:#d5e3ec;border:1px solid var(--ink)}
+.track i{background:#6abdc5!important}
+.formgrid label,.formgrid fieldset{color:var(--ink)}
+.formgrid input,.formgrid select{background:#f8fcff;border:2px solid var(--ink);color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.checks label{background:#f8fcff;border:2px solid var(--ink);color:var(--ink)}
+.checks input{accent-color:#65bdc5}
+.final .star{color:#719bd7;text-shadow:3px 3px 0 var(--ink)}
+.final h1{color:var(--ink);text-shadow:3px 3px 0 white}
+.ticket{background:linear-gradient(120deg,#c5e8e5,#cbdcf2);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);color:var(--ink)}
+
+
+/* COOL COMIC ART DIRECTION — retain the site's own illustrations; use only the reference's graphic language */
+:root{
+ --bg:#eaf2f7;--panel:#f7fbfd;--line:#263746;--text:#203344;--muted:#617687;
+ --lime:#8ed8ce;--ink:#263746;--pink:#a8c6e8;--teal:#65bcb8;--blue:#8daee0;--cream:#f3f8fb;
+ --ice:#dcebf3;--lavender:#b8b9df;--deep:#42677d;
+}
+body{color:var(--text);background-color:var(--bg);background-image:radial-gradient(#42677d18 1px,transparent 1px);background-size:15px 15px}
+header{background:#dcebf3;border-bottom:3px solid var(--ink);box-shadow:0 3px 0 #263746;}
+.logo{color:#203344;text-shadow:1px 1px 0 #fff}.logo span{color:#548e9d}
+header small,.eyebrow,.micro{color:#567184}
+.hero h1{color:#203344;text-shadow:2px 2px 0 #fff}
+.hero h1 span,h2 span{background:linear-gradient(90deg,#65bcb8 0%,#8daee0 55%,#a9a9d4 100%);background-clip:text;color:transparent}
+button{background:#a8dcd7;color:#203344;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:3px}
+button:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.micro{font-weight:700}
+/* Intro visual is an original abstract city-signal emblem, not a full-page reference illustration */
+.orb{width:min(42vw,500px);aspect-ratio:1.42;border:3px solid var(--ink);border-radius:8px;background-color:#d9eaf1;background-image:radial-gradient(#42677d28 1.2px,transparent 1.2px),repeating-conic-gradient(from -8deg at 50% 50%,#a8c6e8 0deg 8deg,#d9eaf1 8deg 16deg);background-size:12px 12px,100% 100%;box-shadow:7px 7px 0 var(--ink);overflow:hidden}
+.orb:before,.orb:after{border:2px dashed #42677d;inset:12% -7%;opacity:.6}.orb b{color:#42677d;text-shadow:2px 2px 0 #fff}.orb i{background:#f7fbfd;color:#31576b;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.quiztop{border-bottom:3px solid var(--ink)}
+.quiztop h2,.page h2{color:#203344;text-shadow:1px 1px 0 #fff}
+.progress b{color:#548e9d}.progress div{height:7px;background:#d2e0e8;border:2px solid var(--ink)}.progress i{background:#65bcb8}
+.symbol,.resultsymbol{border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);background:#d7e9f0;color:#42677d}
+.city-panel{position:relative;isolation:isolate;min-height:320px;padding:0;background:#dcebf3;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden}
+.city-panel .city-art{display:block;width:100%;height:auto;max-height:340px;position:relative;z-index:1}
+.city-panel:before,.city-panel:after{content:none}
+.city-art .building{fill:#b9cbd5;stroke:#456579;stroke-width:2;transition:fill .9s ease,filter .9s ease,opacity .9s ease}
+.city-art .building.colored{filter:drop-shadow(0 0 3px #8dbac5);stroke:#29485b}
+.city-art .window{fill:#eff8fa;opacity:.4}.city-art .window.lit{fill:#fff4c9;opacity:1}
+.city-art .skyline-line{stroke:#55788a;stroke-width:2.5;opacity:.7}.city-art .road{stroke:#55788a;stroke-width:3;opacity:.7}.city-art .label{fill:#31576b;font-weight:700}.city-art .spark{fill:#548e9d}
+.quizbody h3{color:#203344}
+.option{background:#f7fbfd;color:#203344;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);min-height:60px}
+.option:hover{border-color:#548e9d;background:#e0f0f1;box-shadow:5px 5px 0 var(--ink)}
+.letter{background:#c5e5e4;color:#203344;border:2px solid var(--ink);font-weight:700}
+footer{border-top:3px solid var(--ink);color:#567184}.ghost{background:#f7fbfd;color:#31576b;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.cards .card,.district-option,.jobpanel,.scores{background:#f7fbfd;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.card.primary,.district-option.primary{border-color:var(--ink)}.card b,.district-kicker{color:#548e9d}
+.district-option{color:#203344}.district-option.selected{background:#dcefeb;border-color:var(--ink);box-shadow:6px 6px 0 #65bcb8}
+.district-hint,.card p{color:#617687}
+.jobpick{background:#f7fbfd;color:#203344;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.jobpick.selected{background:#dcefeb;color:#203344;border-color:#548e9d}
+.resultgrid h2{color:#203344}.resultsymbol{background-image:radial-gradient(#42677d22 1px,transparent 1px),linear-gradient(145deg,#dcebf3,#c6dce8);background-size:12px 12px,cover;color:#42677d;text-shadow:1px 1px #fff}
+.tags span{background:#dcebf3;border:2px solid var(--ink);color:#31576b;font-weight:600}
+.track{background:#d6e3e9;border:1px solid var(--ink)}.track i{background:#65bcb8!important}
+.formgrid label,.formgrid fieldset{color:#203344;font-weight:600}
+.formgrid input,.formgrid select{background:#f7fbfd;border:2px solid var(--ink);color:#203344;box-shadow:3px 3px 0 #263746}
+.checks label{background:#f7fbfd;border:2px solid var(--ink);color:#203344}.checks input{accent-color:#65bcb8}
+.final .star{color:#548e9d;text-shadow:2px 2px 0 #fff}.final h1{color:#203344;text-shadow:2px 2px 0 #fff}
+.ticket{background:linear-gradient(120deg,#c5e5e4,#cbd9ef);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);color:#203344}
+.ticket hr{border-top:1px dashed #567184}
+@media(max-width:760px){.orb{width:88vw;aspect-ratio:1.35}.city-panel{min-height:240px}.city-art{max-height:270px}}
+
+/* Smooth, organic color restoration across the whole city */
+.city-art{--color-progress:0;}
+.city-art .city-gray{opacity:1;transition:opacity 2.2s cubic-bezier(.2,.72,.2,1);}
+.city-art .city-color{opacity:0;transition:opacity 2.8s cubic-bezier(.18,.72,.22,1);filter:saturate(1.08);}
+.city-art .spark{fill:#7baebd;opacity:.9;animation:sparkle 3.2s ease-in-out infinite alternate}
+@keyframes sparkle{from{opacity:.38}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.city-art .city-gray,.city-art .city-color{transition:none}}
+.city-art .label{font:700 9px 'Space Grotesk',sans-serif;letter-spacing:1.8px;fill:#456b7c}
+.resultsymbol{overflow:hidden;padding:0;display:flex;align-items:stretch;justify-content:center;gap:0;min-height:320px}
+.resultsymbol img{display:block;width:100%;height:100%;min-height:320px;object-fit:contain;flex:1;min-width:0;background:#dcebf3}
+.resultsymbol img+img{border-left:3px solid var(--ink)}
+.finale-art{width:min(760px,100%);height:clamp(190px,34vw,360px);margin:0 auto 28px;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:hidden;display:flex;background:#dcebf3}
+.finale-art img{width:100%;height:100%;min-width:0;object-fit:contain;flex:1;background:#dcebf3}
+.finale-art img+img{border-left:4px solid var(--ink)}
+@media(max-width:760px){.resultsymbol,.resultsymbol img{min-height:220px}.finale-art{height:210px}}
+
+
+/* FINAL CITY RESTORATION — cool radial rays, original skyline, organic color bloom */
+.heading-mark{display:inline-grid;place-items:center;width:.72em;height:.72em;margin:0 .16em .04em 0;font-size:.56em;vertical-align:middle;color:#5faeb8;background:#dcebf3;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transform:rotate(-8deg);text-shadow:none}
+.city-panel{background:#dcebf3!important;padding:8px!important}
+.city-panel .city-art{display:block!important;width:100%;height:auto;max-height:360px;position:relative;z-index:1}
+.city-panel:before,.city-panel:after{content:none!important;display:none!important}
+.city-art .city-gray{opacity:1;transition:opacity 1.4s cubic-bezier(.2,.7,.2,1)}
+.city-art .city-color{opacity:var(--color-opacity,.12);transform-origin:center;clip-path:circle(var(--restore,8%) at 50% 54%);transition:opacity 1.6s cubic-bezier(.18,.72,.22,1),clip-path 2.2s cubic-bezier(.18,.72,.22,1)}
+.city-art .city-atmosphere{opacity:calc(.2 + var(--color-opacity,.12)*.8);transition:opacity 1.5s ease}
+.city-art .label{font:700 9px 'Space Grotesk',sans-serif;letter-spacing:2px;fill:#466a7e}
+.city-panel{isolation:isolate}
+@media(prefers-reduced-motion:reduce){.city-art .city-gray,.city-art .city-color,.city-art .city-atmosphere{transition:none!important}}
+.hero h1 .heading-mark{color:#5faeb8;background:#dcebf3;-webkit-background-clip:border-box;background-clip:border-box}
+
+/* QUIZ LAYOUT UPDATE: full-bleed restoring city background + centered choices */
+#quiz.page{
+  --restore:5%; --color-opacity:.08;
+  position:relative; isolation:isolate; overflow:hidden;
+  width:100%; max-width:none; min-height:calc(100vh - 75px);
+  padding:30px clamp(18px,5vw,76px) 28px;
+  background:#e8f3f8;
+}
+#quiz::before,#quiz::after{
+  content:""; position:absolute; z-index:-2; inset:0;
+  background-image:url('city-background.png');
+  background-size:cover; background-position:center 64%; background-repeat:no-repeat;
+  pointer-events:none;
+}
+#quiz::before{filter:grayscale(1) saturate(.25);opacity:.72;}
+#quiz::after{
+  z-index:-1; opacity:var(--color-opacity);
+  clip-path:circle(var(--restore) at 50% 76%);
+  transition:clip-path 2.8s cubic-bezier(.2,.72,.18,1),opacity 2s ease;
+  filter:saturate(.92);
+}
+#quiz .quiztop,#quiz footer{position:relative;z-index:1;max-width:1120px;margin-left:auto;margin-right:auto}
+#quiz .quiztop{
+  padding:15px 22px 18px; border:2px solid var(--ink); border-radius:12px;
+  background:rgba(248,252,255,.88); backdrop-filter:blur(8px);
+  box-shadow:5px 5px 0 rgba(38,55,70,.72);
+}
+#quiz .quizbody{
+  display:flex; justify-content:center; align-items:center;
+  width:min(100%,900px); max-width:900px; margin:28px auto 24px;
+  min-height:clamp(390px,58vh,590px);
+}
+#quiz .city-panel{display:none!important}
+#quiz .quizbody>div:last-child{
+  width:min(100%,760px); margin:0 auto; padding:clamp(22px,3vw,38px);
+  background:rgba(249,253,255,.94); border:3px solid var(--ink); border-radius:14px;
+  box-shadow:8px 8px 0 rgba(38,55,70,.78); backdrop-filter:blur(9px);
+}
+#quiz .quizbody .eyebrow,#quiz .quizbody h3,#quiz .quizbody .micro{text-align:center}
+#quiz .quizbody h3{font-size:clamp(22px,2.5vw,30px);margin:8px 0 22px}
+#quiz #options{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px;
+  width:100%; margin:0 auto;
+}
+#quiz .option{
+  min-height:78px; margin:0; padding:15px 17px; border-radius:10px;
+  font-size:clamp(14px,1.35vw,17px); line-height:1.55;
+  box-shadow:4px 4px 0 var(--ink); transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+#quiz .option:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+#quiz .letter{flex:0 0 auto;border-radius:7px;min-width:34px;text-align:center}
+#quiz footer{padding:12px 18px;background:rgba(248,252,255,.84);border:2px solid var(--ink);border-radius:10px;backdrop-filter:blur(7px)}
+@media(max-width:760px){
+ #quiz.page{padding:18px 14px 20px;min-height:calc(100vh - 62px)}
+ #quiz::before,#quiz::after{background-position:center bottom}
+ #quiz .quiztop{padding:12px 14px;align-items:center}
+ #quiz .quizbody{min-height:0;margin:22px auto}
+ #quiz .quizbody>div:last-child{padding:20px 16px}
+ #quiz #options{grid-template-columns:1fr;gap:10px}
+ #quiz .option{min-height:62px}
+ #quiz footer{padding:9px 10px}
+}
+@media(prefers-reduced-motion:reduce){#quiz::after{transition:none}}
+
+
+/* NEW INTRO ART PANEL — city radial graphic integrated with the Imagine City theme */
+.orb{
+  width:min(42vw,560px);
+  aspect-ratio:16 / 9;
+  border:3px solid var(--ink);
+  border-radius:12px;
+  background:#dcebf3 url("./city-radial-panel.png") center / 100% 100% no-repeat;
+  box-shadow:7px 7px 0 var(--ink);
+  overflow:hidden;
+  isolation:isolate;
+}
+.orb:before,.orb:after{content:none;display:none}
+.orb b,.orb i:not(.den-label){display:none}
+.orb .den-label{
+  display:block;position:absolute;left:50%;bottom:7%;top:auto;right:auto;
+  transform:translateX(-50%);font:700 12px "Space Grotesk";font-style:normal;
+  letter-spacing:.5px;padding:8px 14px;background:#f7fbfd;color:#31576b;
+  border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);
+}
+@media(max-width:760px){.orb{width:88vw;aspect-ratio:16 / 9}}
+
+/* INTRO PANEL FIX — compact size and all five creative fields visible */
+#intro .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:4vw}
+#intro .orb{
+  width:min(36vw,440px);
+  max-width:100%;
+  aspect-ratio:16 / 9;
+  background:#dcebf3 url("./city-radial-panel.png") center / contain no-repeat;
+  border:3px solid var(--ink);
+  border-radius:14px;
+  box-shadow:6px 6px 0 var(--ink);
+}
+#intro .orb i{display:none!important}
+@media(max-width:760px){
+  #intro .hero{grid-template-columns:1fr;gap:18px}
+  #intro .orb{width:min(88vw,440px);margin:14px auto 0}
+}
